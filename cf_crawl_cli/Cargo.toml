@@ -5,6 +5,9 @@ edition.workspace = true
 description = "CLI for Cloudflare Browser Rendering crawl jobs"
 license = "MIT"
 readme = "../README.md"
+repository = "https://github.com/fdkevin0/cf_crawl.git"
+homepage = "https://github.com/fdkevin0/cf_crawl"
+documentation = "https://github.com/fdkevin0/cf_crawl#readme"
 
 [lib]
 name = "cf_crawl_cli"

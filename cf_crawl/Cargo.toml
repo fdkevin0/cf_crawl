@@ -3,7 +3,8 @@ name = "cf_crawl"
 version.workspace = true
 edition.workspace = true
 description = "Rust SDK for Cloudflare Browser Rendering crawl jobs"
-readme = "../../README.md"
+license = "MIT"
+readme = "../README.md"
 
 [lib]
 name = "cf_crawl"

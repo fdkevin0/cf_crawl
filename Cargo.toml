@@ -1,0 +1,7 @@
+[workspace]
+members = ["crates/cf_crawl", "crates/cf_crawl_cli"]
+resolver = "3"
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
